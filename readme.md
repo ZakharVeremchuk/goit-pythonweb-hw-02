@@ -12,3 +12,4 @@ pip install -r requirements.txt
 python main.py
 ```
 
+![alt text](image.png)
